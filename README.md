@@ -130,19 +130,4 @@ flowchart TD
 
 ---
 
-## 🗺️ Roadmap & Future Scope
 
-- [x] Circular microstrip patch & coaxial probe CAD modeling.
-- [x] Impedance matching optimization at `11.57 GHz` (`S11 = -21.88 dB`).
-- [x] 3D far-field gain pattern verification (`7.29 dB`).
-- [ ] Upload native HFSS design file (`.aedt`) & parametric dimension table.
-- [ ] Add VSWR, Smith Chart, and 2D E-plane / H-plane radiation cuts.
-- [ ] PCB fabrication and VNA measurement comparison.
-
----
-
-## 👤 Author & Acknowledgments
-
-Simulation captures and verification proof prepared for portfolio & technical documentation.
-
-If you find this simulation proof useful, feel free to ⭐ star the repository!
